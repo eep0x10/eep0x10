@@ -1,4 +1,4 @@
-<img src="docs/assets/arcade.svg" width="100%" alt="eep0x10 · Pentester / Red Team — um gato em pixel art observa a cidade ao pôr do sol">
+<img src="docs/assets/red-team.png" width="100%" alt="eep0x10 · Pentester / Red Team — estação de operações com monitores e diagramas de rede">
 
 ## Oi, eu sou o eep0x10 👋
 
